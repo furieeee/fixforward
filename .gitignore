@@ -1,0 +1,13 @@
+# Frontend dependencies and build output
+node_modules/
+dist/
+coverage/
+
+# Local configuration and signing material
+.env
+.env.*
+.gno/
+.gnokey/
+wallets/
+*.key
+*.pem
